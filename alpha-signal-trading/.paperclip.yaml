@@ -1,0 +1,12 @@
+schema: paperclip/v1
+routines:
+  morning-analysis:
+    triggers:
+      - kind: schedule
+        cronExpression: "0 8 * * 1-5"
+        timezone: Asia/Karachi
+  end-of-day-review:
+    triggers:
+      - kind: schedule
+        cronExpression: "0 18 * * 1-5"
+        timezone: Asia/Karachi
